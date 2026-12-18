@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+
+# Optional: only used when REPRODUCE = False in the notebook
+# xgboost
+# catboost
+# shap

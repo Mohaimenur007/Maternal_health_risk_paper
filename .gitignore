@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+__MACOSX/
+# files the notebook writes when it runs
+*.csv
